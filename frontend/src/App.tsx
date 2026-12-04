@@ -107,7 +107,7 @@ export function App() {
     <AuthProvider>
       <CompareProvider>
         <AssistantProvider>
-          <BrowserRouter>
+          <BrowserRouter basename={import.meta.env.BASE_URL}>
             <Suspense fallback={<RouteFallback />}>
               <Routes>
                 <Route path="/" element={<HomePage />} />
