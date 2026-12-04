@@ -44,9 +44,22 @@ Training institutes and technology service businesses receive enquiries across a
 
 ---
 
-## 4. System Architecture
+## 4. System Architecture & Workflow Flowchart
 
-See [docs/architecture.md](docs/architecture.md) and [docs/architecture.svg](docs/architecture.svg) for the full system architecture and database ER diagrams.
+![NexaFlow AI 2.0 Workflow Flowchart](docs/workflow-flowchart.svg)
+
+```mermaid
+flowchart TD
+    A["Visitor (Home / Courses / Search / Pathways)"] --> B["AI Career Counsellor or Contextual Form"]
+    B --> C["POST /api/chat/message (KB + Published Courses -> Gemini API)"]
+    B --> D["POST /api/leads (Pydantic Validation + Idempotency Key)"]
+    D --> E["Persist Lead (NX-YYYYMMDD-XXXX) & WorkflowExecution"]
+    E --> F["Rule-Based Scoring (0–100) -> Hot / Warm / Cold"]
+    F --> G["Optional Gemini Summary & Resend Email (Skipped if unconfigured)"]
+    G --> H["Activity Logged -> Admin Dashboard & Workflow Monitor"]
+```
+
+See [docs/architecture.md](docs/architecture.md), [docs/workflow-flowchart.svg](docs/workflow-flowchart.svg), and [docs/architecture.svg](docs/architecture.svg) for the full system architecture, customer-to-admin flowchart, and database ER diagrams.
 
 ---
 

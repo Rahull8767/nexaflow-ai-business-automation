@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 540" width="1160" height="540" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#14B8A6"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="540" fill="#F8FAFC"/>
+  <text x="36" y="38" font-size="20" font-weight="700" fill="#0F172A">NexaFlow AI 2.0 — End-to-End Platform &amp; Automation Flowchart</text>
+  <text x="36" y="58" font-size="12" fill="#64748B">How visitors discover courses, interact with Gemini AI, submit enquiries, trigger automation, and appear in the Admin Console</text>
+
+  <!-- Row 1: Customer Discovery & AI Flow -->
+  <text x="36" y="92" font-size="11" font-weight="700" fill="#4F46E5">1. DISCOVERY &amp; AI COUNSELLOR FLOW</text>
+
+  <rect x="36" y="106" width="180" height="76" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="126" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Visitor Lands on Site</text>
+  <text x="126" y="152" text-anchor="middle" font-size="11" fill="#64748B">Home / Search / Courses</text>
+  <text x="126" y="168" text-anchor="middle" font-size="11" fill="#64748B">Pathways / Internships</text>
+
+  <rect x="260" y="106" width="205" height="76" rx="8" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="362" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">AI Career Counsellor</text>
+  <text x="362" y="152" text-anchor="middle" font-size="11" fill="#475569">Page Context + History</text>
+  <text x="362" y="168" text-anchor="middle" font-size="11" fill="#475569">Session Token Verified</text>
+
+  <rect x="510" y="106" width="215" height="76" rx="8" fill="#0F172A"/>
+  <text x="617" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Knowledge + Gemini API</text>
+  <text x="617" y="152" text-anchor="middle" font-size="11" fill="#14B8A6">KB Retrieval + Catalogue</text>
+  <text x="617" y="168" text-anchor="middle" font-size="11" fill="#94A3B8">Structured JSON + Citations</text>
+
+  <rect x="770" y="106" width="175" height="76" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="857" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Contextual Action</text>
+  <text x="857" y="152" text-anchor="middle" font-size="11" fill="#64748B">Course Cards / Enquiry</text>
+  <text x="857" y="168" text-anchor="middle" font-size="11" fill="#64748B">Prefilled Service &amp; ID</text>
+
+  <rect x="985" y="106" width="140" height="76" rx="8" fill="#F0FDFA" stroke="#14B8A6" stroke-width="1.5"/>
+  <text x="1055" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Lead Form</text>
+  <text x="1055" y="152" text-anchor="middle" font-size="11" fill="#475569">Validated +</text>
+  <text x="1055" y="168" text-anchor="middle" font-size="11" fill="#475569">Idempotency Key</text>
+
+  <line x1="216" y1="144" x2="254" y2="144" stroke="#4F46E5" stroke-width="1.8" marker-end="url(#arr-indigo)"/>
+  <line x1="465" y1="144" x2="504" y2="144" stroke="#4F46E5" stroke-width="1.8" marker-end="url(#arr-indigo)"/>
+  <line x1="725" y1="144" x2="764" y2="144" stroke="#475569" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="945" y1="144" x2="979" y2="144" stroke="#14B8A6" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+  <!-- Connector down to Automation -->
+  <path d="M 1055 182 L 1055 218 L 126 218 L 126 248" fill="none" stroke="#14B8A6" stroke-width="2" marker-end="url(#arr-teal)"/>
+
+  <!-- Row 2: Event-Triggered Automation Workflow -->
+  <text x="36" y="240" font-size="11" font-weight="700" fill="#14B8A6">2. EVENT-TRIGGERED AUTOMATION WORKFLOW (POST /api/leads)</text>
+
+  <rect x="36" y="254" width="180" height="82" rx="8" fill="#FFFFFF" stroke="#14B8A6" stroke-width="1.5"/>
+  <text x="126" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Step 1–2: Persist Lead</text>
+  <text x="126" y="299" text-anchor="middle" font-size="11" fill="#64748B">Assign NX-YYYYMMDD-XXXX</text>
+  <text x="126" y="316" text-anchor="middle" font-size="11" fill="#64748B">Create Workflow Record</text>
+
+  <rect x="250" y="254" width="195" height="82" rx="8" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="347" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Step 3–4: Score &amp; Classify</text>
+  <text x="347" y="299" text-anchor="middle" font-size="11" fill="#475569">Rule Engine (0–100, v1.0)</text>
+  <text x="347" y="316" text-anchor="middle" font-size="11" fill="#475569">Hot / Warm / Cold + Rules</text>
+
+  <rect x="480" y="254" width="195" height="82" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="577" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Step 5: AI Enrichment</text>
+  <text x="577" y="299" text-anchor="middle" font-size="11" fill="#64748B">Optional Gemini Summary</text>
+  <text x="577" y="316" text-anchor="middle" font-size="11" fill="#64748B">Graceful Skip/Fail Isolation</text>
+
+  <rect x="710" y="254" width="195" height="82" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="807" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Step 6–7: Notifications</text>
+  <text x="807" y="299" text-anchor="middle" font-size="11" fill="#78350F">Optional Resend Emails</text>
+  <text x="807" y="316" text-anchor="middle" font-size="11" fill="#78350F">Skipped if Unconfigured</text>
+
+  <rect x="940" y="254" width="185" height="82" rx="8" fill="#0F172A"/>
+  <text x="1032" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Step 8: Activity &amp; Finalize</text>
+  <text x="1032" y="299" text-anchor="middle" font-size="11" fill="#14B8A6">Log Activity + Duration</text>
+  <text x="1032" y="316" text-anchor="middle" font-size="11" fill="#94A3B8">Completed / Partial</text>
+
+  <line x1="216" y1="295" x2="244" y2="295" stroke="#475569" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="445" y1="295" x2="474" y2="295" stroke="#475569" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="675" y1="295" x2="704" y2="295" stroke="#475569" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="905" y1="295" x2="934" y2="295" stroke="#475569" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <!-- Row 3: Admin Console & Persistence -->
+  <text x="36" y="382" font-size="11" font-weight="700" fill="#0F172A">3. PERSISTENT STORAGE &amp; PROTECTED ADMIN CONSOLE</text>
+
+  <rect x="36" y="396" width="330" height="106" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="201" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">PostgreSQL (Supabase) / SQLite (Dev)</text>
+  <text x="201" y="445" text-anchor="middle" font-size="11" fill="#64748B">Leads • Notes • Status History • Idempotency</text>
+  <text x="201" y="463" text-anchor="middle" font-size="11" fill="#64748B">Workflows • Steps • Activity Logs • Conversations</text>
+  <text x="201" y="481" text-anchor="middle" font-size="11" fill="#64748B">Courses • Categories • Pathways • Internships • KB</text>
+
+  <rect x="410" y="396" width="340" height="106" rx="8" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="580" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Admin Lead &amp; Workflow Console</text>
+  <text x="580" y="445" text-anchor="middle" font-size="11" fill="#475569">Argon2id Auth + Revocable Server Sessions</text>
+  <text x="580" y="463" text-anchor="middle" font-size="11" fill="#475569">Filter Leads • Update Status • Add Notes • CSV Export</text>
+  <text x="580" y="481" text-anchor="middle" font-size="11" fill="#475569">Inspect Step Logs &amp; Retry Failed External Steps</text>
+
+  <rect x="794" y="396" width="331" height="106" rx="8" fill="#F0FDFA" stroke="#14B8A6" stroke-width="1.5"/>
+  <text x="959" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Catalogue CMS &amp; Analytics</text>
+  <text x="959" y="445" text-anchor="middle" font-size="11" fill="#475569">Publish / Archive Courses &amp; Pathways Live</text>
+  <text x="959" y="463" text-anchor="middle" font-size="11" fill="#475569">Manage Knowledge Base &amp; Global FAQs</text>
+  <text x="959" y="481" text-anchor="middle" font-size="11" fill="#475569">DB-Derived Charts + AI Diagnostics</text>
+
+  <line x1="1032" y1="336" x2="1032" y2="365" stroke="#475569" stroke-width="1.8"/>
+  <line x1="1032" y1="365" x2="201" y2="365" stroke="#475569" stroke-width="1.8"/>
+  <line x1="201" y1="365" x2="201" y2="390" stroke="#475569" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="366" y1="449" x2="404" y2="449" stroke="#4F46E5" stroke-width="1.8" marker-end="url(#arr-indigo)"/>
+  <line x1="750" y1="449" x2="788" y2="449" stroke="#14B8A6" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+</svg>
